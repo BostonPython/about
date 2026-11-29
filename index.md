@@ -42,7 +42,11 @@ If you are an employer, you can [announce jobs](jobs.md) and even
 [sponsor](sponsorship.md) or [host](hosting.md) events.
 
 We appreciate [our sponsors](our_sponsors.md)! Learn more about the organizations
-that support us.
+that support us. Would your organization like to support Boston Python? [Learn more
+here!](sponsorship.md) We also accept and appreciate individual donations of any
+amount. See our [donations page](https://donate.bostonpython.com/) to make a contribution.
+Your tax-deductible donation will be made through our fiscal sponsors at the Python Software Foundation. 
+
 
 Other ways to connect with Boston Python people:
 
