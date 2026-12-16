@@ -21,6 +21,8 @@ It's often said that the best way to learn to write programs is to write program
 
 - [Practice Python](https://www.practicepython.org/): 30+ Python exercises for beginners.
 
+- [OnlineCompiler.io Python programs](https://onlinecompiler.io/python-programs): 60 programs to write yourself, each checked by hidden tests in the browser, with hints and no sign-in.
+
 - [CheckIO](https://checkio.org/): Coding games to improve your skills by solving engaging challenges and fun tasks using Python.
 
 - [Python Koans](https://github.com/gregmalcolm/python_koans): A set of exercises for python and test-driven development for beginners.
